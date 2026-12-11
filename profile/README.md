@@ -2,7 +2,75 @@
 
 **Software that does what it says. Merely made!**
 
-Merely builds tools for people who are their own infrastructure.
+Merely builds local-first tools for people who are their own
+infrastructure: a graph browser, the apps beside it, and the Rust stack
+under them. The stack adapts existing projects where possible and writes
+its own as a last resort. Where it has to build, it builds to the spec.
+All of it is experimental, and all of it is open source.
+
+<p align="center">
+  <a href="https://github.com/merely-made/turnstone"><img src="https://github.com/merely-made/turnstone/raw/main/assets/screenshots/tour.gif" alt="A captioned tour of Turnstone: browsing as a graph of pages, with a web page, a Gemini capsule and a Gopher menu open side by side" width="820"></a><br>
+  <sub>Turnstone, the graph browser, recorded from its own test scenario.</sub>
+</p>
+
+**State, in one word:** *sketch* (design, little code) · *prototype* (runs, scope open) · *alpha* (try it from source) · *published* (versions on crates.io) · *fork* (maintained upstream fork).
+
+## Apps
+
+- **[Turnstone](https://github.com/merely-made/turnstone)** · prototype. A browser where pages, notes and media are nodes in a graph you relate and open together. Reads the web, Gemini and Gopher.
+- **[Woodshed](https://github.com/merely-made/woodshed)** · alpha. Practice toolkit for fretted instruments: stage chords and scales, rehearse a set, loop it.
+- **[Knot Editor](https://github.com/merely-made/knot-editor)** · prototype. Edits Djot, Gemtext and Scrolltext where the files live; builds Gemini, Spartan and Scroll sites.
+- **[Cleromancy](https://github.com/merely-made/cleromancy)** · prototype. Tarot, dice and astrology journal. Every reading keeps a replayable record.
+- **[Isocosm](https://github.com/merely-made/isocosm)** · prototype. One simulated world played three ways: a peer-to-peer tabletop, an ecological roguelike, an action RPG.
+
+## Host
+
+- **[Graphshell](https://github.com/merely-made/graphshell)** · prototype. The host layer: the contract between apps that show other apps and apps that can be shown, plus Cambium, the shared interface toolkit.
+
+## Engines
+
+- **[Mere](https://github.com/merely-made/mere)** · prototype. Linked-data engine for a person's graph: who said what, where, and whether it was withdrawn.
+- **[Genet](https://github.com/merely-made/genet)** · prototype. Web engine derived from Servo, rebuilt on its own style, layout and wgpu presentation.
+- **[Vano](https://github.com/merely-made/vano)** · fork. Nova, the data-oriented JavaScript engine Genet runs natively.
+- **[Bole](https://github.com/merely-made/bole)** · fork. Boa, the pure-Rust JavaScript engine for wasm and conformance checks.
+- **[Didgeridoo](https://github.com/merely-made/didgeridoo)** · fork. piccolo, a sandboxed Lua VM.
+- **[Inker](https://github.com/merely-made/inker)** · prototype. Turns an address into a document: picks the engine, runs the reader and smolweb lanes.
+- **[Netrender](https://github.com/merely-made/netrender)** · prototype. Vello and wgpu renderer for display lists.
+- **[Seiche](https://github.com/merely-made/seiche)** · prototype. Spatial runtime: bodies, voxels, fields, force layout.
+- **[Errand](https://github.com/merely-made/errand)** · prototype. Small-web protocols: Gemini, Gopher, Spartan, Misfin, Nex and more.
+- **[Emblem](https://github.com/merely-made/emblem)** · published. IconVG encoder and decoder.
+
+## Data, identity, compute
+
+- **[Eidetic](https://github.com/merely-made/eidetic)** · prototype. Durable storage, graph history, replication and participant gates.
+- **[Dramatis](https://github.com/merely-made/dramatis)** · prototype. Identity: keys, personas, contacts, secret custody.
+- **[Gemot](https://github.com/merely-made/gemot)** · prototype. Community membership, governance and federation.
+- **[Armillary](https://github.com/merely-made/armillary)** · prototype. Actors, execution and app residency.
+- **[Distillery](https://github.com/merely-made/distillery)** · prototype. Model inference and compute jobs across your own devices.
+
+## Network
+
+- **[Murm](https://github.com/merely-made/murm)** · prototype. The peer layer: owns the iroh endpoint, with WebRTC, I2P and Reticulum carriers, sync sessions and conversations.
+- **[p2mere](https://github.com/merely-made/p2mere)** · published. Fork of p2panda: signed logs, sync, group encryption.
+- **[Retinue](https://github.com/merely-made/retinue)** · published. Reticulum and LXMF in Rust, radio interfaces, board firmware, Signalman.
+
+## Embedding in wgpu
+
+- **[wgpu-graft](https://github.com/merely-made/wgpu-graft)** · published. Imports another GPU producer's frames, Servo's included, as wgpu textures.
+- **[wgpu-scry](https://github.com/merely-made/wgpu-scry)** · published. System webviews (WebView2, WKWebView, WebKitGTK, WPE) as wgpu textures.
+- **[wgpu-weld](https://github.com/merely-made/wgpu-weld)** · published. Chromium Embedded Framework as wgpu textures.
+- **[wgpu-cue](https://github.com/merely-made/wgpu-cue)** · prototype. One set of browser controls over any of the engines above.
+
+## Following along
+
+This page changes when the map does. For where a repo stands, read the
+Status section of its README. For how the repos depend on each other, see
+[every repository and how they relate](https://merelyllc.com/repos/).
+The apps run in the browser at [mer3ly.net](https://mer3ly.net/).
+
+<details>
+<summary>Why any of this</summary>
+
 This company emerged from my decade-long obsession with creating a
 different sort of browser.
 
@@ -11,11 +79,6 @@ honest and say I'm pissed. I, like the rest of us born in the 90s,
 was promised Star Trek CGI and got Google Chrome. No offense,
 as that's a tremendous product, but then we got every other browser,
 and they were also Google Chrome, if not in engine then in spirit.
-
-<p align="center">
-  <a href="https://github.com/merely-made/turnstone"><img src="https://github.com/merely-made/turnstone/raw/main/assets/screenshots/tour.gif" alt="A captioned tour of Turnstone: browsing as a graph of pages, with a web page, a Gemini capsule and a Gopher menu open side by side" width="820"></a><br>
-  <sub>Turnstone, the graph browser, recorded from its own test scenario.</sub>
-</p>
 
 **Please, I beg, software that does not upsell**
 
@@ -29,52 +92,6 @@ So I'm making software to delicately extract the shittiest parts of my
 digital experience and replace them with MPL-2.0 implementations. I am
 making extremely biased choices about what I wanna make. I may charge a dollar
 in app stores so I can live. But you can get the releases here for free anyway.
-
-## What I'm building
-
-**[Turnstone](https://github.com/merely-made/turnstone)** is a browser
-where pages, media and notes are nodes in a graph you can relate,
-arrange and open together. It reads the web, Gemini and Gopher.
-
-**[Woodshed](https://github.com/merely-made/woodshed)** is a practice
-toolkit for musicians. Pick a chord and it shows you the fretboard,
-plays it, and suggests what to practice next.
-
-**[Knot Editor](https://github.com/merely-made/knot-editor)** edits Djot,
-Gemtext and Scrolltext files where they already live, with a live preview,
-and builds Gemini, Spartan and Scroll sites from them.
-
-**[Cleromancy](https://github.com/merely-made/cleromancy)** is a tarot,
-dice and astrology journal. Every reading keeps a record you can replay.
-
-**[Isocosm](https://github.com/merely-made/isocosm)** is one simulated
-world played three ways: a pixel-art virtual tabletop with peer-to-peer
-play (Isocosm: VTT), an ecological roguelike of lineages (Isocosm:
-Mesocosm), and a second-person action RPG (Isocosm: Eponym).
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/merely-made/woodshed"><img src="https://github.com/merely-made/woodshed/raw/main/assets/screenshots/stage-related-chord.png" alt="Woodshed showing an A7#5 chord across the fretboard with related chords and arpeggios below"></a><br><sub>Woodshed staging a chord and what relates to it.</sub></td>
-    <td width="50%"><a href="https://github.com/merely-made/knot-editor"><img src="https://github.com/merely-made/knot-editor/raw/main/assets/screenshots/source-beside-preview.png" alt="Knot Editor with a Djot document on the left and its live preview on the right"></a><br><sub>Knot Editor: Djot source beside its preview.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/merely-made/isocosm"><img src="https://github.com/merely-made/isocosm/raw/main/assets/screenshots/battlemap-demo.png" alt="Isocosm's isometric battlemap with four tokens, terrain tools and turn order"></a><br><sub>Isocosm: VTT's battlemap.</sub></td>
-    <td width="50%"><a href="https://github.com/merely-made/genet"><img src="https://github.com/merely-made/genet/raw/main/assets/screenshots/pelt-gemini.png" alt="A Gemini capsule rendered as a serif document by Genet"></a><br><sub>Genet rendering a Gemini capsule.</sub></td>
-  </tr>
-</table>
-
-## What they're built on
-
-**[Mere](https://github.com/merely-made/mere)** is the graph library
-under all of it: addressable content, spatial layouts, local memory,
-and trusted exchange between people.
-
-**[Genet](https://github.com/merely-made/genet)** is a pure-Rust web
-engine, forked from Servo, that apps embed for their own interfaces as
-well as for web pages.
-
-**[Murm](https://github.com/merely-made/murm)** moves data between
-devices: peer connections, sync, and radio protocols.
 
 A few things I learned getting here:
 
@@ -90,15 +107,8 @@ A few things I learned getting here:
 - One GPU device shared up and down the stack, an unhealthy attachment to
   wgpu, and cross-platform ambitions work well together.
 
-## Foundations
-
-[Netrender](https://github.com/merely-made/netrender),
-[Vano](https://github.com/merely-made/vano),
-[Errand](https://github.com/merely-made/errand), and the
-[wgpu interop crates](https://merelyllc.com/repos/#repo-wgpu-graft) support the
-platform and products above.
+</details>
 
 [merelyllc.com](https://merelyllc.com/) ·
-[every repository and how they relate](https://merelyllc.com/repos/) ·
 [community radio](https://merelyllc.com/radio.html) ·
 [mark@merelyllc.com](mailto:mark@merelyllc.com)
