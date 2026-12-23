@@ -18,14 +18,17 @@ All of it is experimental, and all of it is open source.
 ## Apps
 
 - **[Turnstone](https://github.com/merely-made/turnstone)** · prototype. A browser where pages, notes and media are nodes in a graph you relate and open together. Reads the web, Gemini and Gopher.
-- **[Woodshed](https://github.com/merely-made/woodshed)** · alpha. Practice toolkit for fretted instruments: stage chords and scales, rehearse a set, loop it.
-- **[Knot Editor](https://github.com/merely-made/knot-editor)** · prototype. Edits Djot, Gemtext and Scrolltext where the files live; builds Gemini, Spartan and Scroll sites.
+- **[Woodshed](https://github.com/merely-made/woodshed)** · alpha. Practice toolkit for fretted instruments: stage chords and scales, rehearse a set, loop it. Hosts the Hocket, Redshank and Ringdown ports.
+- **[Knot Editor](https://github.com/merely-made/knot-editor)** · prototype. Edits Djot, Markdown, Gemtext and Scrolltext where the files live; builds Gemini, Spartan and Scroll sites.
 - **[Cleromancy](https://github.com/merely-made/cleromancy)** · prototype. Tarot, dice and astrology journal. Every reading keeps a replayable record.
-- **[Isocosm](https://github.com/merely-made/isocosm)** · prototype. One simulated world played three ways: a peer-to-peer tabletop, an ecological roguelike, an action RPG.
+- **[Soothsayer](https://github.com/merely-made/soothsayer)** · prototype. A game about tailoring a fortune in verse and card trails to the person across the table.
+- **[Isocosm](https://github.com/merely-made/isocosm)** · prototype. One simulated world played three ways: a peer-to-peer tabletop, an ecological roguelike (Mesocosm), and an action RPG (Eponym).
 
-## Host
+## Host and UI
 
-- **[Graphshell](https://github.com/merely-made/graphshell)** · prototype. The host layer: the contract between apps that show other apps and apps that can be shown, plus Cambium, the shared interface toolkit.
+- **[Graphshell](https://github.com/merely-made/graphshell)** · prototype. The host layer: contracts between apps that show other apps and apps that can be shown, plus the shared host assembly.
+- **[Cambium](https://github.com/merely-made/cambium)** · prototype. Reactive Rust GUI toolkit for native and web applications over Genet.
+- **[Scenograph](https://github.com/merely-made/scenograph)** · prototype. Scene layout, compilation and presentation engine alongside Genet.
 
 ## Engines
 
@@ -38,13 +41,13 @@ All of it is experimental, and all of it is open source.
 - **[Netrender](https://github.com/merely-made/netrender)** · prototype. Vello and wgpu renderer for display lists.
 - **[Seiche](https://github.com/merely-made/seiche)** · prototype. Spatial runtime: bodies, voxels, fields, force layout.
 - **[Errand](https://github.com/merely-made/errand)** · prototype. Small-web protocols: Gemini, Gopher, Spartan, Misfin, Nex and more.
-- **[Emblem](https://github.com/merely-made/emblem)** · published. IconVG encoder and decoder.
+- **[Emblem](https://github.com/merely-made/emblem)** · published. IconVG encoder and decoder, plus the Pictograph graph drawing helpers.
 
 ## Data, identity, compute
 
 - **[Eidetic](https://github.com/merely-made/eidetic)** · prototype. Durable storage, graph history, replication and participant gates.
 - **[Dramatis](https://github.com/merely-made/dramatis)** · prototype. Identity: keys, personas, contacts, secret custody.
-- **[Gemot](https://github.com/merely-made/gemot)** · prototype. Community membership, governance and federation.
+- **[Gemot](https://github.com/merely-made/gemot)** · prototype. Community membership, governance, site generation and federation.
 - **[Armillary](https://github.com/merely-made/armillary)** · prototype. Actors, execution and app residency.
 - **[Distillery](https://github.com/merely-made/distillery)** · prototype. Model inference and compute jobs across your own devices.
 
@@ -53,6 +56,7 @@ All of it is experimental, and all of it is open source.
 - **[Murm](https://github.com/merely-made/murm)** · prototype. The peer layer: owns the iroh endpoint, with WebRTC, I2P and Reticulum carriers, sync sessions and conversations.
 - **[p2mere](https://github.com/merely-made/p2mere)** · published. Fork of p2panda: signed logs, sync, group encryption.
 - **[Retinue](https://github.com/merely-made/retinue)** · published. Reticulum and LXMF in Rust, radio interfaces, board firmware, Signalman.
+- **[rtc](https://github.com/merely-made/rtc)** · fork. Sans-I/O WebRTC implementation maintained for Genet's WebRTC provider.
 
 ## Embedding in wgpu
 
@@ -112,3 +116,7 @@ A few things I learned getting here:
 [merelyllc.com](https://merelyllc.com/) ·
 [community radio](https://merelyllc.com/radio.html) ·
 [mark@merelyllc.com](mailto:mark@merelyllc.com)
+
+---
+
+*This readme is periodically refreshed with an automated workflow. I edit as needed but take it with a grain of salt!*
